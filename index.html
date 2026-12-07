@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AAKALI - Warangal Food Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍽️ AAKALI</h1>
+  <p>Aakali veste? Near lo Best Hotel Vetukko - Warangal, Hanamkonda, Madikonda, Kazipet</p>
+</header>
+
+<!-- FILTERS - Like TSRTC Gamyam -->
+<section class="filters">
+  <div>
+    <label>📍 Nee Location</label>
+    <select id="locationFilter" onchange="render()">
+      <option value="All">All Locations</option>
+      <option value="Warangal">Warangal</option>
+      <option value="Hanamkonda">Hanamkonda</option>
+      <option value="Madikonda">Madikonda</option>
+      <option value="Kazipet">Kazipet</option>
+    </select>
+  </div>
+  <div>
+    <label>💰 Nee Budget (For 2 Persons)</label>
+    <select id="budgetFilter" onchange="render()">
+      <option value="All">All Budget</option>
+      <option value="low">Under ₹400 - Low</option>
+      <option value="medium">₹400 - ₹800 - Medium</option>
+      <option value="high">₹800 - ₹1200 - High</option>
+      <option value="premium">₹1200+ - Premium</option>
+    </select>
+  </div>
+  <div>
+    <label>⭐ Hotel Type</label>
+    <select id="typeFilter" onchange="render()">
+      <option value="All">All Types</option>
+      <option value="Normal">Normal Hotel</option>
+      <option value="3 Star">3 Star</option>
+      <option value="5 Star">5 Star / Premium</option>
+      <option value="Family">Family Restaurant</option>
+    </select>
+  </div>
+  <div>
+    <label>🔍 Search Hotel / Dish</label>
+    <input type="text" id="searchInput" placeholder="Ex: Biryani, Vindhu..." onkeyup="render()">
+  </div>
+</section>
+
+<p class="result-count"><span id="count">0</span> Hotels Found Near You</p>
+
+<section id="hotelList"></section>
+
+<!-- DETAILS POPUP -->
+<div id="popup" class="popup-hidden">
+  <div class="popup-box">
+    <button onclick="closePopup()" class="close-btn">X Close</button>
+    <div id="popupContent"></div>
+  </div>
+</div>
+
+<footer>AAKALI - Made for Warangal Food Lovers | Timings may change, please call hotel before going.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
